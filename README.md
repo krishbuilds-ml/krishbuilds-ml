@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Krish Mehta 👋
 
-<!--
-**krishbuilds-ml/krishbuilds-ml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Machine Learning Engineer focused on building real-world ML projects.
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Python
+- Pandas, NumPy
+- scikit-learn (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Projects
+- Netflix Data Analysis (in progress)
+- ML Projects (coming soon)
+
+## 🎯 Goal
+To become a Machine Learning Engineer and build scalable ML systems.
